@@ -1,0 +1,11 @@
+Esta es la clase de Git.
+
+Creamos un entorno virtual "env"
+
+Instalamos django. Es un framework de Python.
+
+Hacemos un txt de las depedencias que se requieren. "requirements.txt"
+
+Luego con el gitignore ocultamos la carpeta env para queno se suba a github 
+
+{Hago 2do commit}
